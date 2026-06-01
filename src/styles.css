@@ -1,3 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    button{
+        @apply p-2 bg-blue-500 hover:bg-blue-700 cursor-pointer text-white rounded;
+    }
+    input{
+        @apply border border-1 rounded py-1 px-2;
+    }
+}
